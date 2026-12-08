@@ -139,7 +139,7 @@ class ReportService:
 <html>
 <head>
     <meta charset="utf-8">
-    <title>{title} — SentinelLog Intelligence Dossier</title>
+    <title>{title} - SentinelLog Intelligence Dossier</title>
     <style>
         body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0b0f19; color: #e2e8f0; margin: 0; padding: 40px; }}
         .header {{ border-bottom: 2px solid #06b6d4; padding-bottom: 20px; margin-bottom: 30px; }}

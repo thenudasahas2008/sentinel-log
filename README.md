@@ -1,4 +1,4 @@
-# SentinelLog — Advanced Security Log Intelligence Platform
+# SentinelLog - Advanced Security Log Intelligence Platform
 
 SentinelLog is a production-grade Security Information and Event Management (SIEM) and log intelligence platform engineered for modern Security Operations Centers (SOC). It provides real-time detection rule evaluation, multi-format log ingestion, WebSocket telemetry streaming, and forensic investigation workflows.
 
